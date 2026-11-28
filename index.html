@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Das &amp; Sahoo Advocates | Legal Counsel &amp; Representation</title>
+  <style>
+    :root {
+      --primary: #14213d;
+      --accent: #b48a3c;
+      --accent-dark: #8f6a26;
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6575;
+      --border: #e2e6ee;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      background: linear-gradient(135deg, #101a30 0%, #1d2f54 100%);
+      color: #ffffff;
+      padding: 72px 20px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .hero-inner, .container { max-width: 1120px; margin: 0 auto; }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(180, 138, 60, 0.18);
+      color: #f3d08a;
+      border: 1px solid rgba(180, 138, 60, 0.45);
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(1.8rem, 4vw, 2.9rem); line-height: 1.2; margin-bottom: 14px; }
+    .hero p { color: #d6dde8; max-width: 680px; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 10px;
+      margin-bottom: 8px;
+    }
+    .btn-primary { background-color: var(--accent); color: #ffffff; }
+    .btn-outline { border: 1px solid rgba(255, 255, 255, 0.4); color: #ffffff; }
+    section { padding: 56px 20px; }
+    .section-header { margin-bottom: 28px; }
+    .section-header h2 { font-size: 1.75rem; color: var(--primary); margin-bottom: 6px; }
+    .section-header p { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+    }
+    .card h3 { color: var(--primary); margin-bottom: 8px; font-size: 1.1rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .info-list { list-style: none; }
+    .info-list li { padding: 7px 0; border-bottom: 1px solid var(--border); }
+    .info-list li strong { color: var(--primary); }
+    .disclaimer {
+      background-color: #fff8eb;
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: #4b4538;
+      margin-top: 24px;
+    }
+    footer {
+      background-color: var(--primary);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 22px 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">Das &amp; Sahoo <span>Advocates</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#practice-areas">Practice Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-tag">Legal Chambers &amp; Advisory</span>
+      <h1>Principled Legal Counsel &amp; Dedicated Representation</h1>
+      <p>
+        Das &amp; Sahoo Advocates provides clear, ethical, and thorough legal guidance across civil,
+        commercial, property, and constitutional matters.
+      </p>
+      <a href="#contact" class="btn btn-primary">Schedule Consultation</a>
+      <a href="#practice-areas" class="btn btn-outline">Practice Areas</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About the Chambers</h2>
+        <p>Focused legal research, clear communication, and reliable representation.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Our Approach</h3>
+          <p>
+            Every matter begins with a careful review of facts, documents, and applicable law to help
+            clients make informed decisions and pursue practical resolutions.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Client Standards</h3>
+          <ul class="info-list">
+            <li><strong>Confidentiality:</strong> Client information is handled with strict care.</li>
+            <li><strong>Clarity:</strong> Transparent guidance on procedures and timelines.</li>
+            <li><strong>Ethics:</strong> Guided by Bar Council standards and professional integrity.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice-areas" style="background-color: #f1f4f8;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Practice Areas</h2>
+        <p>Core areas of legal advisory, drafting, and litigation support.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Civil &amp; Property Law</h3>
+          <p>Property disputes, title verification, injunctions, partition suits, and agreements.</p>
+        </div>
+        <div class="card">
+          <h3>Corporate &amp; Commercial</h3>
+          <p>Contracts, business advisory, compliance support, and commercial dispute resolution.</p>
+        </div>
+        <div class="card">
+          <h3>Criminal &amp; Bail Matters</h3>
+          <p>Bail applications, petitions, representation, and trial preparation.</p>
+        </div>
+        <div class="card">
+          <h3>Notices &amp; Drafting</h3>
+          <p>Legal notices, replies, affidavits, deeds, and court petitions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Chamber Contact</h2>
+        <p>Connect with the chambers for appointments and inquiries.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Office Details</h3>
+          <ul class="info-list">
+            <li><strong>Chamber:</strong> Das &amp; Sahoo Advocates</li>
+            <li><strong>Address:</strong> [Add Chamber / Court Address, Odisha]</li>
+            <li><strong>Phone:</strong> [Add Phone Number]</li>
+            <li><strong>Email:</strong> [Add Email Address]</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Consultation Hours</h3>
+          <ul class="info-list">
+            <li><strong>Monday – Saturday:</strong> [e.g., 10:00 AM – 6:00 PM]</li>
+            <li><strong>Appointments:</strong> Prior appointment recommended</li>
+            <li><strong>Sundays / Holidays:</strong> By prior appointment</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <strong>Notice:</strong> This website is for general informational purposes only and does not
+        constitute solicitation, advertisement, or formal legal advice.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year">2026</span> Das &amp; Sahoo Advocates. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
